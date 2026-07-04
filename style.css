@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+}
+
+
+.calculator{
+    width:350px;
+    background:#1e293b;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+}
+
+#inputBox{
+    width:100%;
+    height:80px;
+    border:none;
+    outline:none;
+    background:#0f172a;
+    color:#fff;
+    font-size:2.3rem;
+    text-align:right;
+    padding:20px;
+    border-radius:16px;
+    margin-bottom:22px;
+}
+
+#inputBox::placeholder{
+    color:#94a3b8;
+}
+
+.calculator div{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+    margin-bottom:14px;
+}
+
+button{
+    height:65px;
+    border:none;
+    border-radius:16px;
+    background:#334155;
+    color:#fff;
+    font-size:1.2rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background:#475569;
+}
+
+button:active{
+    transform:scale(.96);
+}
+
+.operator{
+    background:#6366f1;
+}
+
+.operator:hover{
+    background:#4f46e5;
+}
+
+.equalBtn{
+    background:#22c55e;
+}
+
+.equalBtn:hover{
+    background:#16a34a;
+}
+
+@media(max-width:420px){
+
+    .calculator{
+        width:95%;
+        padding:18px;
+    }
+
+    button{
+        height:58px;
+        font-size:1.1rem;
+    }
+
+    #inputBox{
+        height:75px;
+        font-size:2rem;
+    }
+}
